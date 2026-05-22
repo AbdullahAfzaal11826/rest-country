@@ -38,8 +38,8 @@ For this task, I picked **Python** along with the **requests** library.
 
 ## 3. One Real Edge Case
 
-*   **File:** [main.py](file:///c:/Users/a.afzaal/Desktop/Python/main.py)
-*   **Line Numbers:** [Lines 34 to 36](file:///c:/Users/a.afzaal/Desktop/Python/main.py#L34-L36)
+*   **File:** [main.py](main.py)
+*   **Line Numbers:** Lines 34 to 36
 
 ```python
 if not country_list:
